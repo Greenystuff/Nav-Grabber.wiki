@@ -1,0 +1,1 @@
+Ce plugin est capable de récupérer les informations du navigateur auprès du WebSocket.
