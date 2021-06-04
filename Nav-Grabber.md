@@ -1,5 +1,3 @@
-# **StreamDeck & Chrome**
-
 ### Ce Projet comporte 3 modules :
 
 * Une extension Chrome/Edge
