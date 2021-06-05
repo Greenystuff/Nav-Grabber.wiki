@@ -1,5 +1,7 @@
 Il s'agit d'un server qui va s'exécuter au démarrage de Windows en tant que service. Ce server va faire l'intermédiaire entre l'extension de navigateur et le plugin StreamDeck.
 
+_Pensez à placer le dossier complet à un endroit de votre PC où il ne bougera plus._
+
 ## Procédure d'installation
 
 _Il est conseillé d'utiliser [Le terminal](https://www.microsoft.com/fr-fr/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab) de Windows 10 disponible dans le Microsoft Store._
